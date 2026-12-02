@@ -208,3 +208,13 @@ background-color: #e50914;
 .catalogo article:nth-last-of-type(2) p:last-of-type{
     font-style: italic;
 }
+
+footer{
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a{
+    color: #ff7777;
+}
