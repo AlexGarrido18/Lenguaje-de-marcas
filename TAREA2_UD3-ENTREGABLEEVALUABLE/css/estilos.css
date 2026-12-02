@@ -205,6 +205,6 @@ background-color: #e50914;
     color: lightskyblue;
 }
 
-.catalogo article:last-of-type(1) p{
+.catalogo article:nth-last-of-type(2) p:last-of-type{
     font-style: italic;
 }
