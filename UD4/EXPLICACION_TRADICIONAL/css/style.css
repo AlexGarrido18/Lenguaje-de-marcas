@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+
+#parrafo1 {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width: 50%;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+#parrafo2 {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    display: inline-block;
+    width: 49%;
+}
+
+#parrafo3 {
+    background-color: pink;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+a {
+    display: block;
+}
+
+#alumnas {
+    color: red;
+    font-weight: bold;
+    border: 2px solid yellow;
+    width: 100px;
+    display: inline-block;
+    text-align: center;
+}
+
+#imagen1 {
+    width: 225px;
+}
+
+#imagen2 {
+    width: 225px;
+visibility: hidden;}
+
+article:nth-of-type(2) {
+    text-align: center;
+}
+
+#imagen3{
+    width: 225px;
+}
+
