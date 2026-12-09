@@ -218,3 +218,13 @@ footer{
 footer a{
     color: #ff7777;
 }
+
+.catalogo article:nth-of-type(even){
+    box-shadow:0 0 8px #777777;
+}
+
+.catalogo article:only-of-type{
+    width: 350px;
+    text-align: center;
+
+}
