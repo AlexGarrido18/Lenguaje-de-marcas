@@ -48,13 +48,13 @@ a {
 
 #imagen2 {
     width: 225px;
-visibility: hidden;}
+    visibility: hidden;
+}
 
 article:nth-of-type(2) {
     text-align: center;
 }
 
-#imagen3{
+#imagen3 {
     width: 225px;
 }
-
